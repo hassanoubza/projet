@@ -3,6 +3,7 @@ import React from "react";
 import {
   FaInstagram,
   FaWhatsapp,
+  FaFacebook,
 } from "react-icons/fa";
 
 
@@ -26,6 +27,12 @@ const socials: SocialItem[] = [
     link: "https://wa.me/212643577845?text=Hello%20Trips%20to%20Marrakech%2C%20I%20would%20like%20more%20information.",
     bg: "bg-[#25D366]",
     icon: <FaWhatsapp aria-hidden="true" />,
+  },
+  {
+    name: "Facebook",
+    link: "https://www.facebook.com/people/Trips-To-Marrakech/61594154845172/?mibextid=wwXIfr",
+    bg: "bg-[#1877F2]",
+    icon: <FaFacebook aria-hidden="true" />,
   },
 ];
 
