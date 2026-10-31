@@ -392,7 +392,7 @@ export async function getDepartureCities(): Promise<DepartureCity[]> {
       `${apiUrl}/departure_city?${query.toString()}`,
       {
         next: {
-          revalidate: 3600,
+          revalidate: 8600,
           tags: ["wordpress-departure-cities"],
         },
       },
@@ -512,7 +512,7 @@ export async function getToursByIds(
 
     const response = await fetch(`${apiUrl}/tours?${query.toString()}`, {
       next: {
-        revalidate: 3600,
+        revalidate: 8600,
         tags: ["wordpress-tours", "wordpress-related-tours"],
       },
     });

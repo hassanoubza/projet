@@ -2,6 +2,7 @@ import React from "react";
 import { ArrowUpRight, MessageCircle, Sparkles } from "lucide-react";
 import type { Metadata } from "next";
 import ContactForm from "@/components/section/contact/ContactForm";
+import ContactHero from "@/components/section/contact/ContactHero";
 
 
 export const metadata: Metadata = {
@@ -19,26 +20,20 @@ export const metadata: Metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.tripstomarrakech.com/contact",
+    canonical: "https://tripstomarrakech.com/contact",
   },
 
   openGraph: {
     title: "Contact Trips To Marrakech | Create Your Perfect Morocco Tour",
 
-    description:
-      "Get in touch with our local Morocco travel team and design a private tour including Marrakech, Sahara Desert, Atlas Mountains and coastal destinations.",
-
-    url: "https://www.tripstomarrakech.com/contact",
-
+    description:"Get in touch with our local Morocco travel team and design a private tour including Marrakech, Sahara Desert, Atlas Mountains and coastal destinations.",
+    url: "https://tripstomarrakech.com/contact",
     siteName: "Trips To Marrakech",
-
     locale: "en_US",
-
     type: "website",
-
     images: [
       {
-        url: "https://www.tripstomarrakech.com/images/marrakech-hero.jpeg",
+        url: "https://tripstomarrakech.com/images/marrakech-hero.jpeg",
         width: 1200,
         height: 630,
         alt: "Contact Trips To Marrakech for private Morocco tours",
@@ -54,7 +49,7 @@ export const metadata: Metadata = {
     description:
       "Plan your Morocco journey with our local travel experts. Contact us for private tours, day trips and customized itineraries.",
 
-    images: ["https://www.tripstomarrakech.com/images/marrakech-hero.jpeg"],
+    images: ["https://tripstomarrakech.com/images/marrakech-hero.jpeg"],
   },
 
   robots: {
@@ -68,9 +63,9 @@ const jsonLd = {
 
   "@type": "ContactPage",
 
-  "@id": "https://www.tripstomarrakech.com/contact#contact",
+  "@id": "https://tripstomarrakech.com/contact#contact",
 
-  url: "https://www.tripstomarrakech.com/contact",
+  url: "https://tripstomarrakech.com/contact",
 
   name: "Contact Trips To Marrakech",
 
@@ -80,22 +75,22 @@ const jsonLd = {
   mainEntity: {
     "@type": "TravelAgency",
 
-    "@id": "https://www.tripstomarrakech.com/#organization",
+    "@id": "https://tripstomarrakech.com/#organization",
 
     name: "Trips To Marrakech",
 
-    url: "https://www.tripstomarrakech.com",
+    url: "https://tripstomarrakech.com",
 
     logo: {
       "@type": "ImageObject",
 
-      url: "https://www.tripstomarrakech.com/logo.png",
+      url: "https://tripstomarrakech.com/logo.png",
     },
 
     image: {
       "@type": "ImageObject",
 
-      url: "https://www.tripstomarrakech.com/images/marrakech-hero.jpeg",
+      url: "https://tripstomarrakech.com/images/marrakech-hero.jpeg",
     },
 
     description:
@@ -103,7 +98,7 @@ const jsonLd = {
 
     email: "info@tripstomarrakech.com",
 
-    telephone: "+212643577845",
+    telephone: "+16505140122",
 
     address: {
       "@type": "PostalAddress",
@@ -137,7 +132,7 @@ const jsonLd = {
 
       email: "info@tripstomarrakech.com",
 
-      telephone: "+212643577845",
+      telephone: "+16505140122",
 
       availableLanguage: ["English", "French", "Arabic"],
     },
@@ -145,7 +140,8 @@ const jsonLd = {
 };
 
 
-const WHATSAPP_NUMBER = "212643577845";
+
+const WHATSAPP_NUMBER = "16505140122";
 
 
 export default function ContactPage(): React.JSX.Element {
@@ -158,25 +154,10 @@ export default function ContactPage(): React.JSX.Element {
           __html: JSON.stringify(jsonLd),
         }}
       />
-    <section className="bg-background px-4 py-12 text-foreground sm:px-6 lg:px-8 lg:py-16">
-      <section className="mx-auto max-w-6xl">
-        <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-primary">
-            Contact Us
-          </p>
-
-          <h1 className="mt-3 text-3xl font-bold text-heading sm:text-4xl">
-            Let&apos;s Plan Your Morocco Journey
-          </h1>
-
-          <p className="mx-auto mt-4 max-w-xl text-base leading-7 text-text-secondary">
-            Tell us about your travel plans and our local team will help you
-            create a private Morocco tour designed around you.
-          </p>
-        </div>
-
+    <ContactHero numero={WHATSAPP_NUMBER} />
+    <section className="bg-background px-4 py-12 text-foreground sm:px-6 lg:px-8">
+      <section className="mx-auto max-w-7xl">
         <div className="mt-10 grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-          {/* FORM */}
           <div className="rounded-xl border border-border bg-card p-6 shadow-sm sm:p-8">
             <h2 className="text-2xl font-bold text-heading">
               Send us a message

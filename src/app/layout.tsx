@@ -5,6 +5,8 @@ import Footer from "@/components/layout/Footer";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import Watsap from "@/components/ui/Watsap";
 import { Toaster } from "sonner";
+import { GoogleAnalytics } from "@next/third-parties/google";
+
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-heading",
@@ -99,11 +101,8 @@ export const metadata: Metadata = {
 
 
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({children,}: Readonly<{children: React.ReactNode;}>) {
+
   return (
     <html
       lang="en"
@@ -116,6 +115,7 @@ export default function RootLayout({
         <Footer />
         <Watsap />
       </body>
+      <GoogleAnalytics gaId="G-H9RWLE7VM9" />
     </html>
   );
 }

@@ -188,7 +188,7 @@ function BookNowButton({
       onClick={onClick}
       className="group relative inline-flex items-center justify-center overflow-hidden rounded-full bg-primary px-6 py-2 text-sm font-semibold text-primary-foreground shadow-sm transition-all duration-300 hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
     >
-      <span className="relative z-10">Book Your Trip</span>
+      <span className="relative z-10">Get a free quote</span>
       <span
         aria-hidden="true"
         className="absolute inset-0 -translate-x-full bg-white/20 transition-transform duration-500 group-hover:translate-x-0"

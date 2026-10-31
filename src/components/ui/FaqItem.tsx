@@ -8,12 +8,7 @@ type FaqItemProps = {
 };
 
 
-export default function FaqItem({
-  question,
-  answer,
-  isOpen,
-  onClick,
-}: FaqItemProps) {
+export default function FaqItem({question,answer,isOpen,onClick,}: FaqItemProps) {
   return (
     <div className=" overflow-hidden   rounded-xl border border-border bg-card transition-all duration-300 hover:shadow-md">
       <button  type="button"  onClick={onClick}  aria-expanded={isOpen}
@@ -48,12 +43,6 @@ export default function FaqItem({
           </div>
         </div>
       </div>
-
-      {/* SEO FALLBACK */}
-
-      <noscript>
-        <div className="px-6 text-sm text-text-secondary">{answer}</div>
-      </noscript>
     </div>
   );
 }
