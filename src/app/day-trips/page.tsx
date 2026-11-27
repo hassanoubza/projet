@@ -12,13 +12,13 @@ export const metadata: Metadata = {
     "Discover private Morocco day trips from Marrakech and other major cities. Explore Essaouira, Ouzoud Waterfalls, Ourika Valley, Ait Ben Haddou and more with comfortable transport and flexible itineraries.",
 
   alternates: {
-    canonical: "https://www.tripstomarrakech.com/day-trips",
+    canonical: "https://tripstomarrakech.com/day-trips",
   },
 
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://www.tripstomarrakech.com/day-trips",
+    url: "https://tripstomarrakech.com/day-trips",
     siteName: "Trips To Marrakech",
 
     title: "Morocco Day Trips & Excursions | Trips To Marrakech",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "https://www.tripstomarrakech.com/images/marakech.jpeg",
+        url: "https://tripstomarrakech.com/images/marakech.jpeg",
         width: 1200,
         height: 630,
         alt: "Private Morocco day trips and excursions from Marrakech",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     description:
       "Discover private full-day excursions from Marrakech and other Moroccan cities with flexible itineraries and comfortable transport.",
 
-    images: ["https://www.tripstomarrakech.com/images/marakech.jpeg"],
+    images: ["https://tripstomarrakech.com/images/marakech.jpeg"],
   },
 
   robots: {

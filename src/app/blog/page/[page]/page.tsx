@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import BlogArchive from "@/components/section/blog/BlogArchive";
 
-export const revalidate = 86400;
+export const revalidate =3600;
 
 interface PaginatedBlogPageProps {
   params: Promise<{

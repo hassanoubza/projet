@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.tripstomarrakech.com/morocco_tourist",
+    canonical: "https://tripstomarrakech.com/about/morocco_tourist",
   },
 
   openGraph: {
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     description:
       "Explore Morocco's imperial cities, Sahara Desert, Atlas Mountains and cultural heritage. Discover why Morocco is one of the world's most fascinating travel destinations.",
 
-    url: "https://www.tripstomarrakech.com/morocco_tourist",
+    url: "https://tripstomarrakech.com/about/morocco_tourist",
 
     siteName: "Trips To Marrakech",
 
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "https://www.tripstomarrakech.com/images/marakechh.jpeg",
+        url: "https://tripstomarrakech.com/images/marakechh.jpeg",
 
         width: 1200,
 
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     description:
       "Explore Marrakech, Sahara Desert, Atlas Mountains and Morocco's unforgettable cultural experiences.",
 
-    images: ["https://www.tripstomarrakech.com/images/marakechh.jpeg"],
+    images: ["https://tripstomarrakech.com/images/marakechh.jpeg"],
   },
 
   robots: {
@@ -87,9 +87,9 @@ const jsonLd = {
     {
       "@type": "WebPage",
 
-      "@id": "https://www.tripstomarrakech.com/about#webpage",
+      "@id": "https://tripstomarrakech.com/about#webpage",
 
-      url: "https://www.tripstomarrakech.com/morocco_tourist",
+      url: "https://tripstomarrakech.com/about/morocco_tourist",
 
       name: "Discover Morocco | Culture, Landscapes & Authentic Experiences",
 
@@ -97,18 +97,18 @@ const jsonLd = {
         "Discover Morocco, a country of ancient cities, Sahara Desert adventures, Atlas Mountains landscapes and authentic cultural experiences.",
 
       isPartOf: {
-        "@id": "https://www.tripstomarrakech.com/#website",
+        "@id": "https://tripstomarrakech.com/#website",
       },
 
       about: {
-        "@id": "https://www.tripstomarrakech.com/#morocco",
+        "@id": "https://tripstomarrakech.com/#morocco",
       },
     },
 
     {
       "@type": "TouristDestination",
 
-      "@id": "https://www.tripstomarrakech.com/#morocco",
+      "@id": "https://tripstomarrakech.com/#morocco",
 
       name: "Morocco",
 
@@ -123,7 +123,7 @@ const jsonLd = {
         "Private tours",
       ],
 
-      image: ["https://www.tripstomarrakech.com/images/marakechh.jpeg"],
+      image: ["https://tripstomarrakech.com/images/marakechh.jpeg"],
 
       geo: {
         "@type": "GeoCoordinates",
@@ -164,16 +164,16 @@ const jsonLd = {
     {
       "@type": "TravelAgency",
 
-      "@id": "https://www.tripstomarrakech.com/#organization",
+      "@id": "https://tripstomarrakech.com/#organization",
 
       name: "Trips To Marrakech",
 
-      url: "https://www.tripstomarrakech.com",
+      url: "https://tripstomarrakech.com",
 
       logo: {
         "@type": "ImageObject",
 
-        url: "https://www.tripstomarrakech.com/images/logo.png",
+        url: "https://tripstomarrakech.com/images/logo.png",
       },
 
       description:
@@ -200,7 +200,7 @@ const jsonLd = {
     {
       "@type": "BreadcrumbList",
 
-      "@id": "https://www.tripstomarrakech.com/about#breadcrumb",
+      "@id": "https://tripstomarrakech.com/about#breadcrumb",
 
       itemListElement: [
         {
@@ -210,7 +210,7 @@ const jsonLd = {
 
           name: "Home",
 
-          item: "https://www.tripstomarrakech.com",
+          item: "https://tripstomarrakech.com",
         },
 
         {
@@ -220,7 +220,7 @@ const jsonLd = {
 
           name: "Discover Morocco",
 
-          item: "https://www.tripstomarrakech.com/morocco_tourist",
+          item: "https://tripstomarrakech.com/about/morocco_tourist",
         },
       ],
     },

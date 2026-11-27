@@ -165,7 +165,7 @@ export async function getBlogPosts(page = 1,perPage = 6,): Promise<PaginatedBlog
 
     const response = await fetch(`${apiUrl}/posts?${query.toString()}`, {
       next: {
-        revalidate: 86400,
+        revalidate: 3600,
         tags: ["wordpress-blog-posts"],
       },
     });
@@ -220,7 +220,7 @@ export async function getTopBlogPosts(limit = 4): Promise<WordPressBlogCard[]> {
 
     const response = await fetch(`${apiUrl}/posts?${query.toString()}`, {
       next: {
-        revalidate: 86400,
+        revalidate: 3600,
         tags: ["wordpress-blog-posts"],
       },
     });
@@ -262,7 +262,7 @@ export async function getBlogPostBySlug(
     `${getWordPressApiUrl()}/posts?${query.toString()}`,
     {
       next: {
-        revalidate: 86400,
+        revalidate: 3600,
         tags: ["wordpress-blog-posts", `wordpress-blog-post-${slug}`],
       },
     },
@@ -296,7 +296,7 @@ export async function getBlogPostSlugs(): Promise<string[]> {
     `${getWordPressApiUrl()}/posts?${query.toString()}`,
     {
       next: {
-        revalidate: 86400,
+        revalidate: 3600,
         tags: ["wordpress-blog-posts"],
       },
     },

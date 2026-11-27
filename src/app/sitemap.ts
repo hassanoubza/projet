@@ -6,7 +6,7 @@ import { getBlogPostSlugs } from "@/lib/wordpress";
 
 export const revalidate = 3600;
 
-const FALLBACK_SITE_URL = "https://www.tripstomarrakech.com";
+const FALLBACK_SITE_URL = "https://tripstomarrakech.com";
 
 const STATIC_PATHS = [
   "",
@@ -32,6 +32,7 @@ const ACTIVITY_SLUGS = [
   "agafay-desert-sunset-dinner",
   "half-day-guided-marrakech-medina-tour",
   "traditional-moroccan-cooking-class-marrakech",
+  "full-day-trip-in-marrakech-morocco",
 ] as const;
 
 function getSiteUrl(): string {

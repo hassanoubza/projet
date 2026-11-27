@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "Trips To Marrakech",
-      url: "https://www.tripstomarrakech.com",
+      url: "https://tripstomarrakech.com",
     },
   ],
 
@@ -51,14 +51,14 @@ export const metadata: Metadata = {
   category: "Travel",
 
   alternates: {
-    canonical: "https://www.tripstomarrakech.com/",
+    canonical: "https://tripstomarrakech.com",
   },
 
   openGraph: {
     type: "website",
     locale: "en_US",
 
-    url: "https://www.tripstomarrakech.com/",
+    url: "https://tripstomarrakech.com",
 
     siteName: "Trips To Marrakech",
 
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "https://www.tripstomarrakech.com/images/marakechh.jpeg",
+        url: "https://tripstomarrakech.com/images/marakechh.jpeg",
         width: 1200,
         height: 630,
         alt: "Private Morocco tours and Marrakech day trips with Trips To Marrakech",
@@ -85,7 +85,7 @@ export const metadata: Metadata = {
     description:
       "Plan private Morocco tours, Sahara Desert journeys, Marrakech day trips and customized itineraries with local travel experts.",
 
-    images: ["https://www.tripstomarrakech.com/images/marakechh.jpeg"],
+    images: ["https://tripstomarrakech.com/images/marakechh.jpeg"],
   },
 
   robots: {

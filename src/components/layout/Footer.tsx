@@ -1,11 +1,11 @@
 import Image from "next/image";
 import { Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
-import   ReseauxSociaux  from "@/components/ui/ReseauxSociaux";
+import  ReseauxSociaux  from "@/components/ui/ReseauxSociaux";
 
 
 
-const TRIPADVISOR_URL ="https://www.tripadvisor.com/Attraction_Review-g293734-d34332055-Reviews-Treck_To_Morocco-Marrakech_Marrakech_Safi.html";
+const TRIPADVISOR_URL ="https://www.tripadvisor.com/Attraction_Review-g293734-d34332055-Reviews-Trips_To_Marrakech-Marrakech_Marrakech_Safi.html";
 
 
 const FOOTER_TOURS = [
@@ -114,10 +114,10 @@ export default function Footer() {
                 <Phone className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
 
                 <a
-                  href="tel:+212643577845"
+                  href="tel:+16505140122"
                   className="transition hover:text-gold"
                 >
-                  +212643577845
+                  +16505140122
                 </a>
               </li>
 

@@ -18,7 +18,7 @@ type ActivityJsonLdProps = {
 
 
 
-const SITE_URL = "https://www.tripstomarrakech.com";
+const SITE_URL = "https://tripstomarrakech.com";
 
 export default function ActivityJsonLd({ activity }: ActivityJsonLdProps) {
   const pageUrl = `${SITE_URL}/activities/${activity.slug}`;
@@ -78,7 +78,7 @@ export default function ActivityJsonLd({ activity }: ActivityJsonLdProps) {
         "@type": "ListItem",
         position: 2,
         name: "Marrakech Activities",
-        item: `${SITE_URL}/marrakech-activities`,
+        item: `${SITE_URL}/activities`,
       },
       {
         "@type": "ListItem",

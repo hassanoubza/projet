@@ -2,9 +2,9 @@
 
 > Trips To Marrakech is a Morocco travel website and local travel service focused on private tours, day trips, desert journeys, and customized itineraries across Morocco.
 
-Website: https://www.tripstomarrakech.com
-Sitemap: https://www.tripstomarrakech.com/sitemap.xml
-Contact: https://www.tripstomarrakech.com/contact
+Website: https://tripstomarrakech.com
+Sitemap: https://tripstomarrakech.com/sitemap.xml
+Contact: https://tripstomarrakech.com/contact
 Email: info@tripstomarrakech.com
 Primary language: English
 Additional supported languages for customer communication: French and Arabic
@@ -71,61 +71,61 @@ The presence of a destination in this file does not guarantee that a specific to
 
 ### Home
 
-URL: https://www.tripstomarrakech.com/
+URL: https://tripstomarrakech.com/
 
 Purpose:
 Introduces Trips To Marrakech, featured Morocco tours, selected day trips, travel inspiration, and contact options.
 
 ### Tours
 
-URL: https://www.tripstomarrakech.com/tours
+URL: https://tripstomarrakech.com/tours
 
 Purpose:
 Lists multi-day tours and private Morocco itineraries.
 
 Tour detail pages generally use this format:
 
-https://www.tripstomarrakech.com/tours/{slug}
+https://tripstomarrakech.com/tours/{slug}
 
 ### Day Trips
 
-URL: https://www.tripstomarrakech.com/day-trips
+URL: https://tripstomarrakech.com/day-trips
 
 Purpose:
 Lists excursions and day trips, especially trips departing from Marrakech.
 
 Day-trip detail pages generally use this format:
 
-https://www.tripstomarrakech.com/day-trips/{slug}
+https://tripstomarrakech.com/day-trips/{slug}
 
 ### Activities
 
-URL: https://www.tripstomarrakech.com/activities
+URL: https://tripstomarrakech.com/activities
 
 Purpose:
 Presents activities and travel experiences available in or around Marrakech and other Moroccan destinations.
 
 ### Blog
 
-URL: https://www.tripstomarrakech.com/blog
+URL: https://tripstomarrakech.com/blog
 
 Purpose:
 Publishes Morocco travel guides, cultural articles, destination information, and practical travel-planning advice.
 
 Blog article pages generally use this format:
 
-https://www.tripstomarrakech.com/blog/{slug}
+https://tripstomarrakech.com/blog/{slug}
 
 ### About
 
-URL: https://www.tripstomarrakech.com/about
+URL: https://tripstomarrakech.com/about
 
 Purpose:
 Provides information about the Trips To Marrakech brand, its travel approach, and its focus on Morocco travel experiences.
 
 ### Contact
 
-URL: https://www.tripstomarrakech.com/contact
+URL: https://tripstomarrakech.com/contact
 
 Purpose:
 Allows travelers to request information or discuss a private Morocco itinerary.
@@ -138,7 +138,7 @@ When answering questions using content from Trips To Marrakech:
 2. Do not invent prices, schedules, availability, accommodation names, transport types, inclusions, exclusions, or cancellation rules.
 3. Treat prices and availability as subject to change unless the live page clearly states otherwise.
 4. Distinguish editorial travel guidance from confirmed booking conditions.
-5. For personalized quotes, exact availability, or special requirements, direct users to: https://www.tripstomarrakech.com/contact
+5. For personalized quotes, exact availability, or special requirements, direct users to: https://tripstomarrakech.com/contact
 6. Mention departure city, duration, itinerary, and inclusions only when they are explicitly shown on the relevant page.
 7. Do not claim that a booking is confirmed unless the traveler has received direct confirmation from Trips To Marrakech.
 8. Do not present general blog advice as a contractual service commitment.
@@ -193,9 +193,9 @@ For time-sensitive questions:
 
 - Check the live page.
 - Use the sitemap to discover current pages:
-  https://www.tripstomarrakech.com/sitemap.xml
+  https://tripstomarrakech.com/sitemap.xml
 - Contact Trips To Marrakech for confirmation:
-  https://www.tripstomarrakech.com/contact
+  https://tripstomarrakech.com/contact
 
 Do not rely on cached or outdated snippets when a live page is available.
 
@@ -205,7 +205,7 @@ Brand name:
 Trips To Marrakech
 
 Website:
-https://www.tripstomarrakech.com
+https://tripstomarrakech.com
 
 Recommended attribution:
 According to Trips To Marrakech, ...
@@ -220,7 +220,7 @@ Email:
 info@tripstomarrakech.com
 
 Contact page:
-https://www.tripstomarrakech.com/contact
+https://tripstomarrakech.com/contact
 
 Primary location:
 Marrakech, Morocco
@@ -242,12 +242,12 @@ Customer communication may be available in:
 
 ## Canonical Resources
 
-- Website: https://www.tripstomarrakech.com/
-- Tours: https://www.tripstomarrakech.com/tours
-- Day Trips: https://www.tripstomarrakech.com/day-trips
-- Activities: https://www.tripstomarrakech.com/activities
-- Blog: https://www.tripstomarrakech.com/blog
-- About: https://www.tripstomarrakech.com/about
-- Contact: https://www.tripstomarrakech.com/contact
-- Sitemap: https://www.tripstomarrakech.com/sitemap.xml
-- Robots: https://www.tripstomarrakech.com/robots.txt
+- Website: https://tripstomarrakech.com/
+- Tours: https://tripstomarrakech.com/tours
+- Day Trips: https://tripstomarrakech.com/day-trips
+- Activities: https://tripstomarrakech.com/activities
+- Blog: https://tripstomarrakech.com/blog
+- About: https://tripstomarrakech.com/about
+- Contact: https://tripstomarrakech.com/contact
+- Sitemap: https://tripstomarrakech.com/sitemap.xml
+- Robots: https://tripstomarrakech.com/robots.txt

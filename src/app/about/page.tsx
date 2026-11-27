@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.tripstomarrakech.com/about",
+    canonical: "https://tripstomarrakech.com/about",
   },
 
   openGraph: {
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     description:
       "Meet the local team behind private Morocco tours and authentic travel experiences. Explore Marrakech, the Sahara Desert, Atlas Mountains and Morocco's hidden gems with local experts.",
 
-    url: "https://www.tripstomarrakech.com/about",
+    url: "https://tripstomarrakech.com/about",
 
     siteName: "Trips To Marrakech",
 
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "https://www.tripstomarrakech.com/personel/hassan.jpeg",
+        url: "https://tripstomarrakech.com/personel/hassan.jpeg",
 
         width: 1200,
 
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     description:
       "Discover the story behind Trips To Marrakech and our passion for creating authentic private journeys throughout Morocco.",
 
-    images: ["https://www.tripstomarrakech.com/personel/hassan.jpeg"],
+    images: ["https://tripstomarrakech.com/personel/hassan.jpeg"],
   },
 
   robots: {

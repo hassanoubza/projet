@@ -3,8 +3,6 @@ import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 
-
-
 export default async function Hero(): Promise<React.JSX.Element> {
   return (
     <section
@@ -13,7 +11,7 @@ export default async function Hero(): Promise<React.JSX.Element> {
     >
       <Image
         src="/images/desert.png"
-        alt="trips to marakech , Place Jemaa el-Fna animée au coucher du soleil"
+        alt="trips to marakech , Explore Morocco desert"
         fill
         preload
         sizes="100vw"
@@ -21,7 +19,7 @@ export default async function Hero(): Promise<React.JSX.Element> {
         className="object-cover"
       />
 
-      <div className="absolute inset-0 bg-linear-to-b from-[#24160e]/25 via-[#24160e]/50 to-[#24160e]/30" />
+      <div className="absolute inset-0 bg-linear-to-b from-[#24160e]/10 via-[#24160e]/15 to-[#24160e]/5" />
 
       <div className="relative z-10 flex w-full max-w-6xl flex-col items-center px-4 text-center">
         {/* TITLE */}
@@ -33,7 +31,7 @@ export default async function Hero(): Promise<React.JSX.Element> {
         text-[#fffaf2] [text-shadow:0_2px_12px_rgba(36,22,14,0.45)]"
         >
           Private Morocco Tours &
-          <span className="block text-[#f8dfb5]">Marrakech Day Trips</span>
+          <span className="block text-[#f8dfb5]">Trips to Marrakech</span>
         </h1>
 
         {/* DESCRIPTION */}

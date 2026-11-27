@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://www.tripstomarrakech.com/sitemap.xml
+Sitemap: https://tripstomarrakech.com/sitemap.xml
