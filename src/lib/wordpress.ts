@@ -247,68 +247,157 @@ export async function getTopBlogPosts(limit = 4): Promise<WordPressBlogCard[]> {
 }
 
 
+export async function getBlogPostBySlug(slug: string,): Promise<WordPressPost | null> {
 
+  const apiUrl = getWordPressApiUrl();
 
-export async function getBlogPostBySlug(
-  slug: string,
-): Promise<WordPressPost | null> {
-  const query = new URLSearchParams({
-    slug,
-    _embed: "1",
-    status: "publish",
-  });
+  if (!apiUrl) {
+    console.error("WordPress API URL is unavailable.");
+    return null;
+  }
 
-  const response = await fetch(
-    `${getWordPressApiUrl()}/posts?${query.toString()}`,
-    {
+  try {
+    const query = new URLSearchParams({
+      slug,
+      _embed: "1",
+      status: "publish",
+    });
+
+    const response = await fetch(`${apiUrl}/posts?${query.toString()}`, {
       next: {
         revalidate: 3600,
         tags: ["wordpress-blog-posts", `wordpress-blog-post-${slug}`],
       },
-    },
-  );
+      signal: AbortSignal.timeout(15000),
+    });
 
-  if (!response.ok) {
-    throw new Error(
-      `Unable to fetch the WordPress post. Status: ${response.status}`,
+    if (!response.ok) {
+      console.error(
+        `Unable to fetch WordPress post. Status: ${response.status}`,
+      );
+      return null;
+    }
+
+    const posts = (await response.json()) as WordPressPost[];
+
+    return posts[0] ?? null;
+  } catch (error) {
+    console.error(
+      `WordPress post fetching error (${slug}):`,
+      error instanceof Error ? error.message : error,
     );
+
+    return null;
   }
-
-  const posts = (await response.json()) as WordPressPost[];
-
-  return posts[0] ?? null;
 }
+
+
+
+// export async function getBlogPostBySlug(
+//   slug: string,
+// ): Promise<WordPressPost | null> {
+//   const query = new URLSearchParams({
+//     slug,
+//     _embed: "1",
+//     status: "publish",
+//   });
+
+//   const response = await fetch(
+//     `${getWordPressApiUrl()}/posts?${query.toString()}`,
+//     {
+//       next: {
+//         revalidate: 3600,
+//         tags: ["wordpress-blog-posts", `wordpress-blog-post-${slug}`],
+//       },
+//     },
+//   );
+
+//   if (!response.ok) {
+//     throw new Error(
+//       `Unable to fetch the WordPress post. Status: ${response.status}`,
+//     );
+//   }
+
+//   const posts = (await response.json()) as WordPressPost[];
+
+//   return posts[0] ?? null;
+// }
+
+
 
 interface WordPressPostSlug {
   slug: string;
 }
 
 
-
 export async function getBlogPostSlugs(): Promise<string[]> {
-  const query = new URLSearchParams({
-    status: "publish",
-    per_page: "100",
-    _fields: "slug",
-  });
+  const apiUrl = getWordPressApiUrl();
 
-  const response = await fetch(
-    `${getWordPressApiUrl()}/posts?${query.toString()}`,
-    {
+  if (!apiUrl) {
+    console.error("WordPress API URL is unavailable.");
+    return [];
+  }
+
+  try {
+    const query = new URLSearchParams({
+      status: "publish",
+      per_page: "100",
+      _fields: "slug",
+    });
+
+    const response = await fetch(`${apiUrl}/posts?${query.toString()}`, {
       next: {
         revalidate: 3600,
         tags: ["wordpress-blog-posts"],
       },
-    },
-  );
+      signal: AbortSignal.timeout(15000),
+    });
 
-  if (!response.ok) {
-    throw new Error(
-      `Unable to fetch WordPress post slugs. Status: ${response.status}`,
+    if (!response.ok) {
+      console.error(
+        `Unable to fetch WordPress post slugs. Status: ${response.status}`,
+      );
+      return [];
+    }
+
+    const posts = (await response.json()) as WordPressPostSlug[];
+
+    return posts.map((post) => post.slug);
+  } catch (error) {
+    console.error(
+      "WordPress slugs fetching error:",
+      error instanceof Error ? error.message : error,
     );
+
+    return [];
   }
-
-  const posts = (await response.json()) as WordPressPostSlug[];
-
-  return posts.map((post) => post.slug);
 }
+
+
+// export async function getBlogPostSlugs(): Promise<string[]> {
+//   const query = new URLSearchParams({
+//     status: "publish",
+//     per_page: "100",
+//     _fields: "slug",
+//   });
+
+//   const response = await fetch(
+//     `${getWordPressApiUrl()}/posts?${query.toString()}`,
+//     {
+//       next: {
+//         revalidate: 3600,
+//         tags: ["wordpress-blog-posts"],
+//       },
+//     },
+//   );
+
+//   if (!response.ok) {
+//     throw new Error(
+//       `Unable to fetch WordPress post slugs. Status: ${response.status}`,
+//     );
+//   }
+
+//   const posts = (await response.json()) as WordPressPostSlug[];
+
+//   return posts.map((post) => post.slug);
+// }

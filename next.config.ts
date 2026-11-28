@@ -2,10 +2,14 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   devIndicators: false,
+
   images: {
     qualities: [60, 65, 70, 75, 80, 85, 90, 95, 100],
+
     deviceSizes: [640, 750, 828, 1080, 1200],
+
     imageSizes: [16, 32, 64, 128, 256, 384],
+
     remotePatterns: [
       {
         protocol: "https",
@@ -13,7 +17,11 @@ const nextConfig: NextConfig = {
         pathname: "/wp-content/uploads/**",
       },
     ],
-    formats: ["image/avif", "image/webp"],
+
+    formats: ["image/webp", "image/avif"],
+
+    // Cache les images optimisées pendant 24 heures minimum
+    minimumCacheTTL: 86400,
   },
 
   experimental: {

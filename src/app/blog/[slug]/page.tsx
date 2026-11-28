@@ -23,13 +23,13 @@ interface BlogPostPageProps {
 
 
 
-export const revalidate = 86400;
+export const revalidate = 3600;
 export const dynamicParams = true;
 
 export async function generateStaticParams(): Promise<Array<{ slug: string }>> {
   const slugs = await getBlogPostSlugs();
 
-  return slugs.map((slug) => ({
+  return slugs.slice(0, 12).map((slug) => ({
     slug,
   }));
 }
