@@ -30,7 +30,7 @@ export default async function Hero(): Promise<React.JSX.Element> {
           font-extrabold leading-tight
         text-[#fffaf2] [text-shadow:0_2px_12px_rgba(36,22,14,0.45)]"
         >
-          Private Morocco Tours &
+          Private Morocco Tours &{" "}
           <span className="block text-[#f8dfb5]">Trips to Marrakech</span>
         </h1>
 
