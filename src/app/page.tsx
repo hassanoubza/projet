@@ -7,6 +7,7 @@ import TopBlogs from "@/components/section/Home/Topblogs";
 import Tourmarakech from "@/components/section/Home/Tourmarakech";
 import MarrakechActivitiesPreview from "@/components/section/Home/MarrakechActivitiesPreview";
 import TopDayTrips from "@/components/section/Home/TopDayTrips";
+import OrganizationJsonLd from "@/components/seo/OrganizationJsonLd";
 
 import { getTopBlogPosts, htmlToText } from "@/lib/wordpress";
 import {getDepartureCityBySlug,getTourCards,type PaginatedTourCards,} from "@/lib/tours";
@@ -17,7 +18,9 @@ export const revalidate = 3600;
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Private Morocco Tours & Marrakech Day Trips",
+  title: {
+    absolute: "Trips To Marrakech | Private Morocco Tours & Day Trips",
+  },
 
   description: "Book private Morocco tours & Marrakech day trips with local experts. Custom Sahara Desert journeys, Atlas Mountains excursions & tailored itineraries.",
 
@@ -131,6 +134,7 @@ export default async function Home(): Promise<React.JSX.Element> {
 
   return (
     <>
+      <OrganizationJsonLd />
       <Hero />
       <CustomizeTour />
       <WhyUs />
