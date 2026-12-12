@@ -122,6 +122,17 @@ export default function Footer() {
               </li>
 
               <li className="flex gap-3 text-sm leading-6 text-footer-muted">
+                <Phone className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
+
+                <a
+                  href="tel:+212643577845"
+                  className="transition hover:text-gold"
+                >
+                  +212 643 577 845
+                </a>
+              </li>
+
+              <li className="flex gap-3 text-sm leading-6 text-footer-muted">
                 <Mail className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
 
                 <a
