@@ -117,7 +117,7 @@ export default function Footer() {
                   href="tel:+16505140122"
                   className="transition hover:text-gold"
                 >
-                  +16505140122
+                  +1 650 514 0122
                 </a>
               </li>
 
