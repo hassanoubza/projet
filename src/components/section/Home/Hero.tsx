@@ -11,7 +11,7 @@ export default async function Hero(): Promise<React.JSX.Element> {
     >
       <Image
         src="/images/desert.png"
-        alt="trips to marakech , Explore Morocco desert"
+        alt="Trips to Marrakech - private tours in the Morocco desert"
         fill
         preload
         sizes="100vw"
