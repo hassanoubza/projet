@@ -34,6 +34,16 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/blog/things-to-do-in-tangier-best-attractions-places-to-visit",
+        destination: "/blog/what-to-see-in-tangier-best-attractions-things-to-do",
+        permanent: true,
+      },
+      {
+        source: "/blog/morocco-walking-tour-best-cities-and-walking-holidayscopy-seo-title",
+        destination: "/blog/morocco-walking-tour-best-cities-and-walking-holidays",
+        permanent: true,
+      },
+      {
         source: "/:path*",
         has: [
           {
