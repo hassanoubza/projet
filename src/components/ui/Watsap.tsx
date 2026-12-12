@@ -2,7 +2,7 @@ import React from "react";
 import { FaWhatsapp } from "react-icons/fa";
 
 export default function Whatsapp(): React.JSX.Element {
-  const phoneNumber = "16505140122";
+  const phoneNumber = "212643577845";
 
   return (
     <a
