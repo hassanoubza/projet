@@ -98,7 +98,7 @@ const jsonLd = {
 
     email: "info@tripstomarrakech.com",
 
-    telephone: "+16505140122",
+    telephone: "+212643577845",
 
     address: {
       "@type": "PostalAddress",
@@ -122,7 +122,10 @@ const jsonLd = {
     ],
 
     sameAs: [
-      "https://www.instagram.com/tripstomarrakech?igsh=MXE2b3d1YWFlZGhjcA%3D%3D&utm_source=qr",
+      "https://www.instagram.com/tripstomarrakech",
+      "https://www.facebook.com/people/Trips-To-Marrakech/61594154845172/",
+      "https://www.tripadvisor.com/Attraction_Review-g293734-d34332055-Reviews-Trips_To_Marrakech-Marrakech_Marrakech_Safi.html",
+      "https://maps.app.goo.gl/bdwUWEYUNQRzciQ2A",
     ],
 
     contactPoint: {
@@ -132,7 +135,7 @@ const jsonLd = {
 
       email: "info@tripstomarrakech.com",
 
-      telephone: "+16505140122",
+      telephone: "+212643577845",
 
       availableLanguage: ["English", "French", "Arabic"],
     },
