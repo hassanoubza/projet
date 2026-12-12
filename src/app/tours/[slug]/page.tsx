@@ -28,6 +28,7 @@ import FAQSection from "@/components/section/tours/FAQsection";
 import Itinerary from "@/components/section/tours/Itenerary";
 import Highlights from "@/components/section/tours/Highlites";
 import ContactAdventure from "@/components/ui/ContactAdventure";
+import TravelGuides from "@/components/section/tours/TravelGuides";
 import RelatedTours from "@/components/section/tours/RelatedTours";
 import InstagramSection from "@/components/ui/Instgramme";
 
@@ -212,6 +213,13 @@ async function page({ params }: Props): Promise<React.JSX.Element> {
                 included={included}
                 excluded={excluded}
                 label="Included & Excluded"
+              />
+            </div>
+
+            <div id="travel-guides" className="pt-8 sm:pt-10">
+              <TravelGuides
+                searchText={[tourTitle, tourdetails.slug, overview, JSON.stringify(itinerary)].join(" ")}
+                label="Plan Your Trip"
               />
             </div>
           </div>
