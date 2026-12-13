@@ -19,12 +19,14 @@ const PLACE_GUIDES: { keywords: RegExp; guides: GuideLink[] }[] = [
     keywords: /merzouga|erg chebbi|sahara/i,
     guides: [
       { href: "/blog/merzouga-desert-guide-sahara-experiences", label: "Merzouga desert guide" },
+      { href: "/blog/camel-trekking-in-morocco-merzouga-zagora-what-to-expect", label: "Camel trekking in Morocco" },
       { href: "/blog/sahara-at-night-a-magical-moroccan-desert-experience", label: "The Sahara at night" },
     ],
   },
   {
     keywords: /zagora|merzouga/i,
     guides: [
+      { href: "/blog/camel-trekking-in-morocco-merzouga-zagora-what-to-expect", label: "Camel trekking in Morocco" },
       { href: "/blog/merzouga-vs-zagora-which-desert-tour-from-marrakech", label: "Merzouga vs Zagora: which desert to choose" },
     ],
   },
@@ -32,6 +34,12 @@ const PLACE_GUIDES: { keywords: RegExp; guides: GuideLink[] }[] = [
     keywords: /ait[ -]?ben[ -]?haddou|ouarzazate/i,
     guides: [
       { href: "/blog/ait-benhaddou-history-filming-locations-how-to-visit", label: "Ait Benhaddou guide" },
+    ],
+  },
+  {
+    keywords: /ouarzazate/i,
+    guides: [
+      { href: "/blog/ouarzazate-things-to-do-hollywood-of-africa", label: "Things to do in Ouarzazate" },
     ],
   },
   {
@@ -44,6 +52,12 @@ const PLACE_GUIDES: { keywords: RegExp; guides: GuideLink[] }[] = [
     keywords: /\bfes\b|\bfez\b/i,
     guides: [
       { href: "/blog/things-to-do-in-fes-best-attractions-places-to-visit", label: "Things to do in Fes" },
+    ],
+  },
+  {
+    keywords: /volubilis|meknes/i,
+    guides: [
+      { href: "/blog/volubilis-morocco-roman-ruins-history-how-to-visit", label: "Volubilis Roman ruins guide" },
     ],
   },
   {
@@ -107,7 +121,7 @@ const ALWAYS_EXTERNAL: GuideLink[] = [
   { href: "https://www.gov.uk/foreign-travel-advice/morocco", label: "UK Foreign Travel Advice: Morocco" },
 ];
 
-const MAX_INTERNAL = 7;
+const MAX_INTERNAL = 8;
 
 function pickGuides(searchText: string): { internal: GuideLink[]; external: GuideLink[] } {
   const internal: GuideLink[] = [];
